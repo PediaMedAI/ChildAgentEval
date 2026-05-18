@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use ChildAgentEval, please cite the paper."
+title: "Evaluating Cognitive Age Alignment in Interactive AI Agents"
+type: software
+authors:
+  - family-names: Shen
+    given-names: Yifan
+  - family-names: Zhang
+    given-names: Jiawen
+  - family-names: Xu
+    given-names: Jian
+  - family-names: Kim
+    given-names: Junho
+  - family-names: Lourentzou
+    given-names: Ismini
+  - family-names: Cao
+    given-names: Xu
+  - family-names: Huang
+    given-names: Meihuan
+year: 2026
+date-released: "2026-05-09"
+abstract: "ChildAgentEval is an interactive evaluation framework for measuring cognitive age alignment in multimodal large language model agents."
+contact:
+  - family-names: Shen
+    given-names: Yifan
+    email: yifan26@illinois.edu
+preferred-citation:
+  type: generic
+  title: "Evaluating Cognitive Age Alignment in Interactive AI Agents"
+  authors:
+    - family-names: Shen
+      given-names: Yifan
+    - family-names: Zhang
+      given-names: Jiawen
+    - family-names: Xu
+      given-names: Jian
+    - family-names: Kim
+      given-names: Junho
+    - family-names: Lourentzou
+      given-names: Ismini
+    - family-names: Cao
+      given-names: Xu
+    - family-names: Huang
+      given-names: Meihuan
+  year: 2026
